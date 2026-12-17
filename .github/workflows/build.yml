@@ -1,0 +1,28 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: microsoft/setup-msbuild@v3
+
+      # The project asks for toolset v145 and falls back to the runner's default toolset if absent.
+      - name: Build Release|x64
+        run: msbuild WideSnap\WideSnap.vcxproj -m -nologo -p:Configuration=Release -p:Platform=x64 -p:OutDir=${{ github.workspace }}\out\
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: WideSnap
+          path: out/WideSnap.exe
+          if-no-files-found: error

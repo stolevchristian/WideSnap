@@ -1,0 +1,42 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+ipch/
+*.aps
+
+# Build output (MSBuild default OutDir/IntDir at any depth, incl. WideSnap/WideSnap/)
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+ARM/
+ARM64/
+WideSnap/WideSnap/
+out/
+
+# Compiler / linker intermediates
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.exp
+*.lib
+*.res
+*.cod
+*.tmp
+*.exe
+*.dll

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WideSnap/WideSnap.vcxproj" Id="d23331f5-0445-4cef-87d5-812ba0ae7ca0" />
+</Solution>
